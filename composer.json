@@ -1,0 +1,16 @@
+{
+    "name": "acc/alumni-management-system",
+    "description": "Web-based alumni tracking platform for Aklan Catholic College",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.0",
+        "ext-pdo": "*",
+        "ext-fileinfo": "*",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "config": {
+        "sort-packages": true,
+        "optimize-autoloader": true
+    }
+}

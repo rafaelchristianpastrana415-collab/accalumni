@@ -1,0 +1,6 @@
+# Clean aliases for the OTP endpoints. Everything else is served as-is.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^verify-otp/?$ api/verify-otp.php [L]
+    RewriteRule ^resend-otp/?$ api/resend-otp.php [L]
+</IfModule>
